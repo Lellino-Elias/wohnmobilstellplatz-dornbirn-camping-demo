@@ -28,7 +28,7 @@ const wohnmobilstellplatzDornbirn: CampsiteConfig = {
     {
       title: "Andocken & versorgt sein",
       text: "Drei Plätze — Anton, Berta und Cäsar — mit eigener Versorgungssäule für Strom, Wasser und Entsorgung.",
-      image: { src: `${IMG}/amenity-47d95a4cb9.webp`, alt: "Wohnmobile auf den Stellplätzen bei Familie Mathis in Dornbirn, Tiny House LORE im Hintergrund" },
+      image: { src: `${IMG}/amenity-5518034f19.webp`, alt: "Wohnmobilstellplätze Anton, Berta und Cäsar mit dem roten Tiny House LORE am Teich und Blick zum Karren, Sommer" },
     },
     {
       title: "Kuschel-Atmosphäre",
@@ -38,7 +38,7 @@ const wohnmobilstellplatzDornbirn: CampsiteConfig = {
     {
       title: "Mitten in Dornbirn",
       text: "Der Hausberg Karren mit Seilbahn ist von überall sichtbar, Stadt und Bus nur Minuten entfernt.",
-      image: { src: `${IMG}/amenity-5518034f19.webp`, alt: "Stellplätze und Tiny House mit Blick zum Karren in Dornbirn" },
+      image: { src: `${IMG}/amenity-47d95a4cb9.webp`, alt: "Sonnige Winterlandschaft: Wohnmobile auf den Stellplätzen und das rote Tiny House LORE mit dem Karren im Hintergrund" },
     },
   ],
 
@@ -110,7 +110,7 @@ const wohnmobilstellplatzDornbirn: CampsiteConfig = {
     intro: "Ein paar ruhige Eindrücke vom Tiny House LORE und dem Garten am Wasser.",
     tag: "Dornbirn · Vorarlberg",
     images: [
-      { src: `${IMG}/amenity-36a95e63c7.webp`, alt: "Der Teich beim Tiny House LORE in Dornbirn" },
+      { src: `${IMG}/amenity-40d70f0f72.webp`, alt: "Terrasse am Teich mit Sonnensegel und Cortenstahlskulptur beim Tiny House LORE" },
       { src: `${IMG}/amenity-63c8bbd58c.webp`, alt: "Wohnraum mit Kaminofen und Esstisch im Tiny House LORE" },
     ],
   },
